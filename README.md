@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **git**
 
-- 💬 Ask me about **Unifi, OpenWRT and Linux**
+- 💬 Ask me about **Unifi, Docker and Linux**
 
 - 📫 How to reach me **noahstech.exe@tutamail.com**
 
@@ -26,12 +26,12 @@
 
 </p>
 
-<h3 align="left">Languages and Tools that I know:</h3>
+<h3 align="left">Languages and Tools that I know how to use:</h3>
 <p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-</a> <a href="https://openwrt.org/" target="_blank" rel="noreferrer"> <img src="https://icons-for-free.com/iff/png/256/openwrt-1331550891955088043.png" alt="OpenWRT" width="40" height="40"/> </a>
 </a> <a href="https://ui.com/" target="_blank" rel="noreferrer"> <img src="https://pbs.twimg.com/profile_images/1610157462321254402/tMCv8T-y_400x400.png" alt="Ubiquiti" width="40" height="40"/> </a>
 <a href="https://www.microsoft.com/fr-fr/windows?r=1" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" alt="Windows" width="40" height="40"/> </a>
+<a href="https://code.visualstudio.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/langfr-960px-Visual_Studio_Code_1.35_icon.svg.png" alt="Visual Studio Code" width="40" height="40"/> </a>
 </p>
