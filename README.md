@@ -17,9 +17,6 @@
   <a href="mailto:noahstech.exe@tutamail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Mail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="mail icon"  />
   </a>
-  <a href="https://discord.com/users/@a._.pancake" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord icon"  />
-  </a>
 </div>
 
 #
